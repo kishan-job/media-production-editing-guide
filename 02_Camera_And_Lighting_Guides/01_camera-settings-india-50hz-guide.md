@@ -150,3 +150,107 @@
 | **Bright Sunlight** (Photos) | **ISO 100** (Lowest) | **No** (Just use a fast shutter like 1/2000s) |
 | **Indoors / Evening** | **ISO 400 – 1600** | **No** (You need all the light you can get) |
 | **Dark Night / Low Light** | **ISO 1600 – 6400+** | **No** (Never use an ND filter in the dark) |
+
+
+
+# PART 4: PAL (50 Hz) Standard, Flicker Fixes, Frame Rates & Multi-Camera Sync (India)
+
+---
+
+## 1. What is PAL (50 Hz) vs. NTSC (60 Hz)?
+**PAL (50 Hz)** is the video and electricity standard used in **India, Europe, the UK, Australia, and the Middle East**, where electrical power pulses **50 times per second (50 Hz)** and cameras record video at **25fps, 50fps, or 100fps** (divisible by 50) so indoor lights never flicker on camera.
+
+Every professional camera has a menu setting asking you to choose between **PAL** and **NTSC**, because different countries run their power grids at different frequencies:
+
+| Video Standard | Countries Where Used | Power Grid Frequency | Camera Frame Rates (FPS) | Matching Shutter Speeds |
+| :--- | :--- | :--- | :--- | :--- |
+| **PAL (50 Hz)** | India, UK, Europe, Australia, Middle East | **50 Hz** (lights pulse 100x/sec) | **25fps, 50fps, 100fps** | **1/50s, 1/100s, 1/200s** |
+| **NTSC (60 Hz)** | USA, Canada, Japan, South Korea | **60 Hz** (lights pulse 120x/sec) | **24fps, 30fps (29.97), 60fps, 120fps** | **1/50s, 1/60s, 1/120s** |
+
+### Why PAL (50 Hz) Matters for Shoots in India
+1. **Prevents Rolling Black Flicker Bars:** Because wedding halls, mandaps, and homes in India run on 50 Hz electricity, indoor LED lights flicker 100 times per second. Setting cameras to **PAL (25fps / 50fps)** with **1/50s or 1/100s** shutter speed syncs the camera with India's power grid so the video stays clean.
+2. **Fixes Factory-Default NTSC Mismatches (29.970 FPS):** Cameras imported or reset to factory defaults often boot up in **NTSC (30fps / 29.97fps)**. Leaving a second camera in NTSC causes severe frame rate mismatches against a main cinema camera shooting in PAL (25fps). Switching all cameras to **PAL** locks them to **25fps / 50fps**.
+
+---
+
+## 2. How 1/50s and 1/100s Shutter Speeds Fix Flicker in India's 50 Hz Power
+* **The Core Rule:** Matching your camera's shutter speed to **1/50s** or **1/100s** synchronizes the camera sensor with the **100 Hz pulsing cycle** of Indian AC-powered lights, eliminating flickering and dark horizontal banding.
+* **The Physics (50 Hz AC = 100 Hz Light Pulse):**
+  * In India, electrical grids supply Alternating Current (AC) at **50 Hz**, meaning the electrical current reverses direction 50 times per second.
+  * Because an artificial bulb lights up on **both** the positive and negative peaks of each electrical wave, lights actually pulse (dim and brighten) **100 times per second (100 Hz)**.
+* **Why Flicker & Banding Happen:**
+  * **Out-of-Sync Exposure:** If your shutter speed is set to a mismatched number like **1/60s** or **1/125s**, each frame captures a different slice of the light's brightness cycle—some frames catch peak brightness while others catch the dim dip.
+  * **Rolling Shutter Banding:** Most modern digital cameras scan the image sensor line-by-line from top to bottom rather than all at once. When a light pulses mid-scan, dark horizontal bars ("banding") scroll across your photo or video.
+* **How the 1/50s and 1/100s Fix Works:**
+  * **1/100s (Exact 1-Cycle Match):** Since the light pulses 100 times a second, each full dim-to-bright cycle takes exactly **1/100th of a second**. Setting your shutter to **1/100s** ensures every frame and every line of the sensor captures one complete, identical light cycle, giving uniform brightness.
+  * **1/50s (Exact 2-Cycle Match):** A shutter speed of **1/50s** stays open long enough to capture **two complete light pulses** per frame. Because the total amount of light captured in every single frame stays identical (and is double the brightness of 1/100s), exposure remains completely consistent.
+  * **Multiples & Divisors (1/25s, 1/200s):** Keeping your shutter speed on an even multiple or fraction of the 100 Hz pulse rate—such as **1/25s** (4 complete cycles) or **1/200s** (half a cycle)—keeps exposure aligned with the wave.
+* **Workaround for Cheap / Budget LEDs:**
+  * Some inexpensive LED bulbs and tube lights in India use cheap drivers that flicker at irregular frequencies rather than a clean 100 Hz.
+  * If **1/50s** or **1/100s** still shows slight banding under a cheap LED, turn on your camera's **Anti-Flicker / Synchro Scan** mode to fine-tune the shutter speed in tiny increments (e.g., **1/98.5s**) until the bars disappear.
+
+### Quick Camera Settings Guide (India / 50 Hz)
+
+| Video Frame Rate | Recommended Shutter Speed | Light Cycles Captured |
+| :--- | :--- | :--- |
+| **25 fps** (Standard PAL) | **1/50s** or **1/100s** | 2 cycles or 1 cycle |
+| **50 fps** (Smooth / Slow-mo) | **1/100s** | 1 cycle |
+| **100 fps** (High Slow-mo) | **1/100s** or **1/200s** | 1 cycle or 0.5 cycle |
+| **Still Photography** | **1/100s** or **1/50s** | 1 cycle or 2 cycles |
+
+---
+
+## 3. What Shutter Speed to Use for 120 fps in India
+* **The Short Answer:** For **120 fps** in India (50 Hz power), set your shutter speed to **1/200s** or **1/100s** (if your camera allows a 360-degree shutter), or **switch your frame rate to 100 fps instead**.
+* **Why 120 fps Clashes:** Because 120 fps is built for 60 Hz regions (like the US / NTSC), it does not divide evenly into India's 100 Hz light pulse cycle.
+* **Best Shutter Speeds at 120 fps:**
+  * **1/200s (Best Option):** Keeps your shutter speed aligned with half of a 100 Hz light pulse while giving you crisp motion blur for slow-motion video. *(Caveat: On some cameras, you may still see a very faint, slow brightness wave because 120 fps doesn't divide evenly into 100 Hz).*
+  * **1/100s (Zero Flicker, More Blur):** If your camera lets you use a shutter speed slower than your frame rate (360-degree shutter, found on some Sony, Canon, or cinema cameras), **1/100s** captures one full light cycle per frame and completely removes flicker, though fast movement will look slightly blurred.
+* **The Better Alternative — Switch to 100 fps (PAL):**
+  * Change your camera's video system from **NTSC to PAL** to unlock **100 fps**.
+  * Pair **100 fps** with **1/100s** or **1/200s**. Because 100 fps matches India's 100 Hz light cycle 1:1, it eliminates flicker 100% while still giving you smooth 4x slow-motion (when played back at 25 fps).
+
+### 120 fps vs. 100 fps Comparison Table (India)
+
+| Frame Rate | Best Shutter Speed | Flicker Result in India |
+| :--- | :--- | :--- |
+| **120 fps** (NTSC) | **1/200s** | Minimizes banding, slight brightness pulse possible |
+| **120 fps** (NTSC) | **1/100s** | Zero flicker (if camera allows shutter < fps) |
+| **100 fps** (PAL) | **1/100s** or **1/200s** | **Completely flicker-free** (Recommended) |
+
+---
+
+## 4. Multi-Camera Frame Rate Mistakes & Editor Timeline Mistakes (Root Cause Breakdown)
+When a photography team uses two or more cameras without syncing their menu settings beforehand, each camera records in a different frame rate—and the editor ends up exporting videos at whatever random timeline setting they opened that day:
+
+### Mistake 1: Unsynced Camera Frame Rates on Set
+* **Main Cinema Camera (e.g., Sony FX3):** Set properly to **PAL (25fps / 100fps conformed to 25p)**.
+* **Second Camera (Traditional / Stage Video Camera):** Left at factory-default **NTSC (29.970 FPS / 30fps)**.
+* **Result:** Mixing 25fps and 29.970fps footage locks full-length event edits to **29.970 FPS**, causing frame drops, stutter, and audio drift.
+
+### Mistake 2: Dropping 25fps Footage into a 24.000 FPS Editor Timeline
+* **What Happens:** Dropping 25fps cinema camera clips onto a **24.000 FPS** timeline forces the editing software to drop **1 frame every second**.
+* **Result:** Subtle micro-stutter and jitter on panning shots and gimbal movements.
+
+### Mistake 3: Exporting Normal-Speed Video at 50.000 FPS
+* **What Happens:** Exporting an entire normal-speed event edit at **50.000 FPS** instead of **25.000 FPS** removes natural cinematic motion blur.
+* **Result:** Normal walking and talking gets an artificial "TV news / soap opera" look, increases file size, and makes **older Smart TVs refuse to play the file over USB**.
+
+---
+
+## 5. How to Match Different Camera Brands (Sony, Canon, Nikon, DJI)
+If the team uses different camera brands (for example, a **Sony FX3** alongside a **Canon**, **Nikon**, or **DJI drone**), they can match seamlessly in editing by following these rules:
+
+* **Log Profiles Speak the Same Language:** Even though Sony calls its Log profile **S-Log3**, Canon calls it **C-Log**, Nikon calls it **N-Log**, and DJI calls it **D-Log**, modern editing software like **DaVinci Resolve Studio** has a built-in **Color Space Transform (CST)** tool. With two clicks, the editor converts both cameras into the exact same **Rec. 709** color space so skin tones and silk saree/outfit colors match across every cut.
+* **The Real Culprit Behind Color Mismatches:** Colors usually clash between two cameras not because of the camera brand, but because one cameraman left **White Balance on Auto** while the other set it manually—or one camera shot in **Log** while the second camera shot in standard **Rec. 709**.
+
+### Three Mandatory Rules for Mixed-Brand Multi-Camera Shoots
+1. **Same Frame Rate System:** Lock every camera and drone to **PAL (50 Hz) — 25fps / 50fps** (never 24fps or 30fps/29.97fps mixing).
+2. **Matching Picture Profile Type:** Either all highlight cameras in **Log** (`S-Log3` / `C-Log` / `N-Log` / `D-Log`), or all traditional stage cameras in **Rec. 709**.
+3. **Locked Manual White Balance (Kelvin):** Every cameraman sets the **exact same Kelvin temperature** (e.g., `4200K` or `5200K`) instead of Auto White Balance so skin tones don't shift warm-to-cool when cutting between Camera 1 and Camera 2.
+
+---
+
+## 6. Pre-Shoot & Editor Lock Rules (Copy-Paste Clause)
+* **On-Set Lock:** Verify **PAL (50 Hz)**, **25fps / 50fps**, matching Log/Rec. 709 profiles, and identical **manual Kelvin White Balance** across every camera and drone before rolling.
+
