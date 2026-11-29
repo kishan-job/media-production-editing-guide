@@ -165,3 +165,68 @@ Hi! When delivering the **final edited videos**, please share:
   * India uses the **PAL / 50 Hz** standard (`25fps` and `50fps`), whereas the US/Japan use **NTSC / 60 Hz** (`24fps`, `30fps`, `60fps`, `120fps`). Using `25fps` and `50fps` in India prevents indoor LED flicker and matches Indian TV/broadcast standards.
 * **Backup & Storage Hygiene:**
   * Bring a **2 TB to 4 TB external USB 3.0 / USB-C HDD or SSD** to copy the unedited camera folders (`PRIVATE > M4ROOT > CLIP` on Sony cameras) immediately after the event, and keep the folder structure intact so the `.XML` metadata files stay paired with the `.MP4` videos.
+ 
+
+# Part 5: PAL (50 Hz), Multi-Camera Sync, Slow-Mo FPS Rules & TV Playback
+
+## 1. What Is PAL (50 Hz) vs. NTSC (60 Hz)?
+Every professional camera has a menu setting to switch between **PAL** and **NTSC**, because different countries run their electrical grids at different frequencies:
+
+| Video Standard | Countries Where Used | Power Grid Frequency | Camera Frame Rates (FPS) | Matching Shutter Speeds |
+| :--- | :--- | :--- | :--- | :--- |
+| **PAL (50 Hz)** | **India**, UK, Europe, Australia, Middle East | **50 Hz** *(lights pulse 100x/sec)* | **25fps**, **50fps**, **100fps** | **1/50s**, **1/100s**, **1/200s** |
+| **NTSC (60 Hz)** | USA, Canada, Japan, South Korea | **60 Hz** *(lights pulse 120x/sec)* | **24fps**, **30fps** (`29.97`), **60fps**, **120fps** | **1/50s**, **1/60s**, **1/120s** |
+
+* **Why PAL (50 Hz) is mandatory in India:** Indian wedding halls, mandaps, and homes run on **50 Hz electricity** (indoor LEDs flicker 100 times/sec). Locking cameras to **PAL (`25fps` / `50fps` / `100fps`)** with **`1/50s`, `1/100s`, or `1/200s` shutter speed** prevents rolling black flicker bars and matches Indian broadcast/TV standards.
+
+---
+
+## 2. How Different Frame Rates (`25fps`, `50fps`, `100fps`) Work Together
+Shooting different clips at `25fps`, `50fps`, and `100fps` during the **same shoot** is completely fine—and expected—as long as **all of them belong to the PAL (50 Hz) family** and are edited on a **`25.000 FPS` timeline**:
+
+| Shooting Frame Rate | Slow-Motion Speed on a `25fps` Timeline | Shutter Speed | When to Use | When NOT to Use |
+| :--- | :--- | :--- | :--- | :--- |
+| **`25fps`** *(Base Rate)* | **1x Normal Speed** *(Real-time)* | **`1/50s`** | Talking, wedding mantras, reception speeches, walking normally, cover song lip-syncing | Slow-motion shots (will look choppy if slowed down in editing) |
+| **`50fps`** *(Smooth Slow-Mo)* | **2x Slow Motion** *(50% speed)* | **`1/100s`** | **Indoor night** slow-mo (marriage/reception), dancing, candid smiles, indoor/night cover song B-roll | Normal-speed playback (causes "live TV news / soap opera" look) |
+| **`100fps`** *(Extra / Super Slow-Mo)* | **4x Super Slow Motion** *(25% speed)* | **`1/100s` or `1/200s`** | **Outdoor daytime** flower showers (*talambralu* / *poola jada*), dramatic entries, outfit twirls (with **ND filters**) | **Indoor night / low-light** shoots (lets in 4x less light -> grainy footage & LED flicker) and normal-speed talking |
+
+* **Why `100fps` works cleanly on a `25fps` timeline:** Because `100` divides evenly by `25` (`100 ÷ 25 = 4`), every frame plays smoothly at **4x slow motion** with zero frame-dropping stutter.
+* **S&Q Mode vs. Standard High-FPS (`50p` / `100p`):** In-camera `slowAndQuickMotion (S&Q)` bakes slow motion into the file immediately, **disables audio recording**, and disables gyro stabilization metadata (`status="none"` on Sony FX3). Shoot standard `50p` / `100p` whenever scratch audio is needed.
+
+---
+
+## 3. Case Study: Frame Rate & Second-Camera Mistakes in Our Engagement Videos
+Inspecting the MediaInfo of our three engagement deliverables revealed **three different frame rates (`24.000 FPS`, `29.970 FPS`, and `50.000 FPS`)** caused by unsynced camera menus and inconsistent editor timelines:
+
+1. **Main Cinema Camera (Sony FX3) = `25fps` / `100fps` (PAL / 50 Hz):**
+   * The Sony FX3 XML files confirmed `captureFps="100.00p"` conformed to `25p` (`PAL`).
+2. **Second Camera (Traditional / Stage Video Camera) = `29.970 FPS` (`30fps` NTSC Mistake):**
+   * Most video cameras ship from the factory defaulted to **NTSC (`30fps` / `60fps`)**. Because the second cameraman did not switch their camera menu to **PAL (`25fps` / `50fps`)**, the 49-minute full `Engagement.mp4` video got locked to **`29.970 FPS`**.
+3. **Editor's Timeline Mistakes (`24.000 FPS` & `50.000 FPS`):**
+   * **`engagement teaser 1080p final.mp4` (`24.000 FPS`):** The editor dropped `25fps` Sony FX3 clips onto a `24fps` timeline, which drops 1 frame every second and causes subtle micro-stutter on smooth panning shots.
+   * **`Dasari Pellichoopulu.mp4` (`50.000 FPS`):** The editor exported the entire timeline at `50fps` instead of `25fps`, giving normal-speed walking a "TV news" look and causing older Smart TVs (2013 Samsung & 2018 Sony models) to reject the file over USB.
+
+---
+
+## 4. Rules for Multi-Camera & Mixed-Brand Shoots (Sony, Canon, Nikon, DJI)
+When a team uses **two or more cameras** (even across different brands), enforce these **four sync rules** before rolling:
+
+1. **Lock Every Camera & Drone to PAL (50 Hz):**
+   * All cameras (main cinema body, stage camera, and drone) must stay strictly within **PAL (`25fps` / `50fps` / `100fps`)**—never `24fps` or `30fps` (`29.97fps`).
+2. **Match Picture Profile Types Across Brands:**
+   * **For Highlights / Cover Song:** All cameras shoot in their respective **Log profile** (**`S-Log3`** on Sony, **`C-Log`** on Canon, **`N-Log`** on Nikon, **`D-Log`** on DJI). In DaVinci Resolve Studio, **Color Space Transform (CST)** converts all brands cleanly into the exact same **`Rec. 709`** color space.
+   * **For Traditional Stage Coverage:** All cameras shoot in **`Rec. 709`** (Standard). Never mix one camera in `Log` and another in `Rec. 709` on the same scene, and never apply a Log conversion LUT to `Rec. 709` footage.
+3. **Lock Manual White Balance (Kelvin):**
+   * Every cameraman must set the **exact same manual Kelvin temperature** (e.g., `4200K` or `5200K`) instead of `Auto White Balance`, preventing warm-to-cool skin tone shifts when cutting between Camera 1 and Camera 2.
+4. **Lock Timeline & Final Export to `25.000 FPS`:**
+   * All final exported deliverables (`4K Master`, `1080p TV Copy`, and `WhatsApp Copy`) must be rendered at **`25.000 FPS`**.
+
+---
+
+## 5. Before vs. After Encoding & Smart TV Playback Rules
+* **Before (In-Camera Encoding):** Shoot in **`4K`, `10-bit 4:2:2`, `Log`** (`H.264` / `H.265` / `ProRes`). Raw `10-bit 4:2:2` `.MP4` files **cannot** play directly on Smart TVs via USB (TVs lack 4:2:2 hardware decoders, and Log footage looks washed-out grey until graded).
+* **After (Final Export Encoding):** The editor converts `Log` → **`Rec. 709`** and exports **`8-bit 4:2:0` `.MP4` (`H.264`)** at **`25.000 FPS`**:
+  * **4K Master Copy (Modern 4K TV & YouTube):** `3840x2160`, `8-bit 4:2:0`, `Rec. 709`, `H.264` (`High@L5.1`), `25fps`, **35–50 Mbps**.
+  * **1080p TV / Full Event Copy (Universal USB Playback on Older & Newer TVs):** `1920x1080`, `8-bit 4:2:0`, `Rec. 709`, `H.264` (**`High@L4.1`**, never `High@L5`), **`25fps`** (never `50fps`), **12–18 Mbps**, on an **`NTFS` (MBR)** USB drive (or play any original file directly via **Laptop HDMI + VLC**).
+  * **WhatsApp / Social Media Copy:** `1920x1080`, `8-bit 4:2:0`, `Rec. 709`, `H.264`, `25fps`, **8–12 Mbps** (keep under **100 MB** and send using WhatsApp **HD** or **Document** mode).
+
