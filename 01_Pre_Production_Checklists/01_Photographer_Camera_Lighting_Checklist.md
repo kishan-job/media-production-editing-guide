@@ -256,3 +256,76 @@ Hi! Here are the exact video specs, lighting setup, and deliverables we need for
 * [Paste your WhatsApp reference video links / Instagram Reels / YouTube links here before sending]
 
 Please let me know once you've reviewed everything and can confirm! 🙏
+
+
+
+----
+# Claude Message
+
+## Claude WhatsApp Msg 1 (Before the Shoot: Camera, Lighting & Deliverables)
+Hi! Here are the exact video specs, lighting setup, and deliverables we need for our upcoming shoots. Please review every point and confirm your team can support this setup:
+
+🎥 *CAMERA & VIDEO SPECS*
+1. *Quality & Color (All Highlights & Cover Song):* Shoot in 4K, 10-bit 4:2:2 using a Log profile (S-Log3 / C-Log / N-Log).
+2. *Marriage & Reception (Indoor Night):* Use 25fps (1/50s shutter) for normal speed and 50fps (1/100s shutter) for slow motion (avoid 100fps at night so the video stays bright and grain-free, and enable Variable Shutter / Anti-Flicker if any mandap or DJ LED lights flicker).
+3. *Cinematic Cover Song (Day & Night, Indoor & Outdoor):* Use 25fps for normal lip-syncing, 100fps for 4x extra slow motion during outdoor daytime (with ND filters), and 50fps for 2x slow motion during indoor/night scenes. Use standard 50p/100p (not S&Q mode) when scratch audio is needed.
+4. *Full Traditional Rituals & Reception Coverage:* Shoot in 4K or 1080p, Rec. 709 at 25fps/50fps with clean external lapel mic/soundboard audio for mantras and speeches.
+5. *Multi-Camera & Mixed-Brand Consistency (All Cameras & Drones):* Every camera set to PAL (50 Hz) — 25fps / 50fps / 100fps only (no 24fps or 30fps/29.97fps), matching Log profiles for highlights or Rec. 709 for stage coverage, and the same manual White Balance (Kelvin) on all cameras.
+
+💡 *LIGHTING SETUP*
+1. *Marriage & Reception (Indoor Night):* Continuous COB video LED lights with large softboxes/lanterns (separate from photo flashes), bi-color adjustable to match mandap lights, plus a backlight for couple shots.
+2. *Cover Song (Outdoor Daytime):* A large overhead diffuser (scrim) and 5-in-1 reflectors to soften harsh sunlight, plus ND filters for the lenses.
+3. *Cover Song (Outdoor Night / Indoor Mood):* Portable battery-powered LED tubes or RGB panels for dark outdoor/night scenes.
+
+📂 *RAW DATA HANDOVER*
+1. *Full Card Folders:* Copy every card with its full folder structure (e.g. PRIVATE > M4ROOT > CLIP on Sony) so the .XML files stay with the .MP4 clips, organized by event/scene.
+2. *Two Copies:* Keep two copies (your studio drive + our external hard drive) and check they play before formatting any card.
+
+📦 *FINAL DELIVERABLES (All at 25.000 FPS, 8-bit 4:2:0, Rec. 709, H.264 .MP4)*
+1. *4K Master Copies (Cover Song, Teaser & Highlights):* 4K UHD (3840x2160), 35–50 Mbps, for 4K TV and YouTube.
+2. *1080p TV & Full Event Videos:* Complete Marriage & Reception videos (plus 1080p highlight copies) in 1080p, H.264 High@L4.1, 12–18 Mbps, with clean synced audio so they play on all TVs via USB.
+3. *WhatsApp & Social Media Copies:* 1080p, 8–12 Mbps, under 100 MB, of the teaser, cover song, and highlights.
+
+📎 *REFERENCE VIDEOS & LINKS*
+- [Paste your WhatsApp reference video links / Instagram Reels / YouTube links here before sending]
+
+Please let me know once you've reviewed everything and can confirm! 🙏
+
+---
+
+## Claude WhatsApp Msg 2 (After the Shoot: Editing, Photos & Final Check)
+Hi! Since your studio is also editing our videos and photos, here is what we need after the shoot. Please review every point and confirm:
+
+🎬 *EDITING SETUP*
+1. *Timeline:* Edit on a 25.000 FPS timeline (no 24, 29.97, 30 or 50 fps timelines).
+2. *Color Conversion:* Convert Log to Rec. 709 with Color Space Transform for each camera (never put a Log LUT on Rec. 709 clips).
+3. *Speed:* Keep speeches, mantras and lip-sync at 100% speed; slow down only the 50fps (50%) and 100fps (25%) shots.
+
+🎞️ *EDITING STYLE*
+1. *Full Marriage & Reception:* Documentary style, in order, full rituals and speeches with clean audio.
+2. *Highlights & Teaser:* Emotional pacing with real ritual audio and slow-motion reactions.
+3. *Reception Highlights:* Upbeat cuts on the music beat, speed ramps for entries.
+4. *Cover Song:* Strict lip-sync on verses, 4x slow-motion B-roll matched to the song.
+5. *Haldi:* Fast, fun cuts with speed ramps on flower/turmeric splashes.
+
+🌈 *COLOR, AUDIO & MUSIC*
+1. *Color:* Natural skin tones, all cameras matched, no orange or pale faces from hall lights.
+2. *Audio:* Lapel/mixer audio only (camera mic muted), music lowered under speech, no clipping (peaks below -1 dB).
+3. *Music:* Please share the song list before the final edit and use licensed/copyright-safe music for YouTube & Instagram.
+
+⏱️ *DRAFTS & REVISIONS*
+1. *Lengths:* Teaser [__] min, Highlights [__] min, Full Marriage & Reception full length.
+2. *First Draft:* 1080p draft by [date]; we will send feedback with timecodes (e.g. "02:15 – cut this shot").
+3. *Revisions:* [__] rounds of changes included.
+
+📸 *PHOTO EDITING & ALBUM*
+1. *Edited Photos:* About [__] fully edited photos per event (color, exposure, skin tones), plus all selected photos lightly corrected.
+2. *Album:* Share the album design draft for approval before printing.
+3. *Exports:* Print copies as full-resolution JPEG; sharing copies as JPEG (long edge 2048 px) for WhatsApp/Instagram.
+4. *RAW Photos:* Please let us know if the original RAW files will be shared too.
+
+✅ *BEFORE SENDING FINAL FILES*
+1. *Quick Check:* Check every final video is 25.000 FPS, H.264, 8-bit 4:2:0 (1080p TV copy at High@L4.1) and test-play the 1080p copy on a TV via USB.
+2. *Archive:* Keep the project file and 4K masters for a few months in case we need changes.
+
+Thank you! Please confirm once you've reviewed these points. 🙏
